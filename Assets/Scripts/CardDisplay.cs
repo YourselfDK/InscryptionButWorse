@@ -2,16 +2,16 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using Productions;
-using UnityEngine.UIElements;
 
 public class CardDisplay : MonoBehaviour
 {
     public Card cardData;
-    public UnityEngine.UI.Image cardImage;
+    public Image cardImage;
     public TMP_Text nameText;
     public TMP_Text healthText;
     public TMP_Text damageText;
-    public UnityEngine.UI.Image[] typeImages;
+    public Image[] typeImages;
+    public Image displayImage;
 
     private Color[] cardColors =
     {
@@ -29,12 +29,6 @@ public class CardDisplay : MonoBehaviour
         Color.blue // Technology
     };
 
-
-    void Start()
-    {
-        UpdateCardDisplay();
-    }
-
     public void UpdateCardDisplay()
     {
         // Update the main cards image color based on its first card type
@@ -45,6 +39,7 @@ public class CardDisplay : MonoBehaviour
         damageText.text = cardData.damage.ToString();
         // To show multiple values in one text object:
         // damageText.text = $"{cardData.damageMin} - {cardData.damageMax}";
+        displayImage.sprite = cardData.cardSprite;
 
 
         // Update type images

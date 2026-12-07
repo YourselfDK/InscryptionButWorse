@@ -1400,7 +1400,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04305a381f13c36468ad7ee63824487a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CardDisplay
-  cardData: {fileID: 11400000, guid: 06239952bbdafd946a3eeb3e4513d6be, type: 2}
+  cardData: {fileID: 0}
   cardImage: {fileID: 8849917388585709342}
   nameText: {fileID: 2884967905068685926}
   healthText: {fileID: 1894068260751395840}
@@ -1410,6 +1410,7 @@ MonoBehaviour:
   - {fileID: 902971277543060960}
   - {fileID: 4540885938438899095}
   - {fileID: 4617005767285589539}
+  displayImage: {fileID: 3810632576410038196}
 --- !u!61 &1437049255129130421
 BoxCollider2D:
   m_ObjectHideFlags: 0

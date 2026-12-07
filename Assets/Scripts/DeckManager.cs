@@ -7,6 +7,10 @@ public class DeckManager : MonoBehaviour
 {
     public List<Card> allCards = new List<Card>();
 
+    public int startingHandSize = 6;
+    public int currentHandSize;
+    public int maxHandSize = 10;
+
     private int currentIndex = 0;
 
     private void Start()
@@ -19,7 +23,7 @@ public class DeckManager : MonoBehaviour
 
         // For drawing 
         HandManager hand = FindAnyObjectByType<HandManager>();
-        for (int i = 0; i < 6; i++)
+        for (int i = 0; i < startingHandSize; i++)
         {
             DrawCard(hand);
         }
@@ -27,13 +31,18 @@ public class DeckManager : MonoBehaviour
 
     public void DrawCard(HandManager handManager)
     {
-        // If there are no more cards, return to start
-        if(allCards.Count == 0)
-        return;
+        // First, check for maxHandSize!
+        if (handManager.cardsInHand.Count < maxHandSize)
+        {
+            // If there are no more cards, return to start
+            if (allCards.Count == 0)
+            return;
 
-        // Adds every card in allCards to an index, where they can be drawn in order
-        Card nextCard = allCards[currentIndex];
-        handManager.AddCardToHand(nextCard);
-        currentIndex = (currentIndex +1) % allCards.Count; 
+            // Adds every card in allCards to an index, where they can be drawn in order
+            Card nextCard = allCards[currentIndex];
+            handManager.AddCardToHand(nextCard);
+            currentIndex = (currentIndex + 1) % allCards.Count;
+        }
+        currentHandSize = handManager.cardsInHand.Count;
     }
 }

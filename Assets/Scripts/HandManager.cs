@@ -7,14 +7,12 @@ using Unity.VisualScripting;
 
 public class HandManager : MonoBehaviour
 {
-    public DeckManager deckManager;
     public GameObject cardPrefab; // Assign the card prefab in the inspector
     public Transform handTransform; // Center for hand position
 
     public float fanSpread = -7.5f; // How much your hand is spread
     public float cardSpacing = 150f;
     public float verticalSpacing = 100f;
-    public int maxHandSize = 10;
 
     public List<GameObject> cardsInHand = new List<GameObject>(); // A list of card objects in hand
 
@@ -24,18 +22,15 @@ public class HandManager : MonoBehaviour
 
     public void AddCardToHand(Card cardData)
     {
-        // First, check for maxHandSize!
-        if (cardsInHand.Count < maxHandSize)
-        {
             // Instantiate the card
             GameObject newCard = Instantiate(cardPrefab, handTransform.position, Quaternion.identity, handTransform);
             cardsInHand.Add(newCard);
 
             // Set the carddata of the instantiated card 
             newCard.GetComponent<CardDisplay>().cardData = cardData;
+            newCard.GetComponent<CardDisplay>().UpdateCardDisplay();
 
             UpdateHandVisuals();
-        }
     }
 
     private void Update()
@@ -44,7 +39,7 @@ public class HandManager : MonoBehaviour
         // Might use later for testing
     }
 
-    private void UpdateHandVisuals()
+    public void UpdateHandVisuals()
     {
         int cardCount = cardsInHand.Count;
 

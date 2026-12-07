@@ -13,6 +13,8 @@ namespace Productions
         public int damage;
         public Sprite cardSprite;
         public List<DamageType> damageType;
+        public GameObject prefab;
+        public AttackPattern attackPattern;
 
         public enum CardType
         {
@@ -28,6 +30,17 @@ namespace Productions
             Undead,
             Magickal,
             Technology,
+        }
+
+        public enum AttackPattern
+        {
+            Single,
+            Multitarget,
+            Pronged, // Should function as the goat-thing from Inscryption, hits squares to the left and right of it
+            Column,
+            Row,
+            TwoByTwo,
+            FourByFour
         }
     }
 }
