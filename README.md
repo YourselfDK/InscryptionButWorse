@@ -62,6 +62,8 @@ Game features:
 |     Making the Arc Render script                                               |     1.5                            |
 |     Code   commenting + bugfixing                                              |     1                              |
 |     Making poster                                                              |     0.5                            |
+|     Making the GameManager script                                              |     1                              |
+|     Making the visible grid                                                    |     1                              |
 |     Making readme                                                              |     0.5                            |
 |     **All**                                                                    |     **11.5**                       |
 
