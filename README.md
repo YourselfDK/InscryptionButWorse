@@ -1,6 +1,6 @@
 # Inscryption-But-Worse Mini-project
 
-![Visual](Images/01_ExampleGame_Rato-Cato.gif)
+![Visual](Assets/Ins.png)
 
 ## Overview of the Game
 The project is the game Inscryption, but worse.
