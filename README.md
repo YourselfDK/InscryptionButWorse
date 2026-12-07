@@ -37,6 +37,10 @@ Game features:
 - CardMovement – Logic for moving cards from hand. Keeps track of cards state (In hand, being played, being hovered).
 - DeckManager – Makes a list of cards, and keeps track of what has already been drawn from deck. Also, gives commands to draw when needed.
 - HandManager - Contains the actual logic for adding more cards to hand. Also decides cards position in hand.
+- OptionsManager - Nothing yet
+- AudioManager - Nothing yet
+- GameManager - Instantiates OptionsManager, AudioManager and DeckManager
+
 
 ### Models & Prefabs
 - Prefabs for the shack and trees, downloaded from the [Unity Asset Store](https://assetstore.unity.com/packages/3d/environments/low-poly-woods-lifestyle-65306)
