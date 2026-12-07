@@ -40,6 +40,8 @@ Game features:
 - OptionsManager - Nothing yet
 - AudioManager - Nothing yet
 - GameManager - Instantiates OptionsManager, AudioManager and DeckManager
+- GridCell - Each individual cell of the grid. Stores its location, if it's full, and if so, what it's filled with.
+- GridManager - Generates the grid, places objects in the cells, and tells when they're full.
 
 
 ### Models & Prefabs
