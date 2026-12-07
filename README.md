@@ -57,8 +57,9 @@ Game features:
 |     Making the Card Movement script                                            |     1                              |
 |     Making the Arc Render script                                               |     1.5                            |
 |     Code   commenting + bugfixing                                              |     1                              |
+|     Making poster                                                              |     0.5                            |
 |     Making readme                                                              |     0.5                            |
-|     **All**                                                                        |     **11**                           |
+|     **All**                                                                    |     **11.5**                       |
 
 ## References
 - [How to make a card game in Unity](https://www.youtube.com/playlist?list=PLK8cTgLAUsQHkfCF73d43jhn185fu5h5c)
