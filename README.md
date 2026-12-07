@@ -37,6 +37,12 @@ Game features:
 - CardMovement – Logic for moving cards from hand. Keeps track of cards state (In hand, being played, being hovered).
 - DeckManager – Makes a list of cards, and keeps track of what has already been drawn from deck. Also, gives commands to draw when needed.
 - HandManager - Contains the actual logic for adding more cards to hand. Also decides cards position in hand.
+- OptionsManager - Nothing yet
+- AudioManager - Nothing yet
+- GameManager - Instantiates OptionsManager, AudioManager and DeckManager
+- GridCell - Each individual cell of the grid. Stores its location, if it's full, and if so, what it's filled with.
+- GridManager - Generates the grid, places objects in the cells, and tells when they're full.
+
 
 ### Models & Prefabs
 - Prefabs for the shack and trees, downloaded from the [Unity Asset Store](https://assetstore.unity.com/packages/3d/environments/low-poly-woods-lifestyle-65306)
@@ -52,13 +58,16 @@ Game features:
 |     Defining what traits cards needed, and how to store them.                  |     1                              |
 |     Making the first prefab of a card, and designing their visuals.            |     1                              |
 |     Making the Card Display script                                             |     0.5                            |
-|     Making the Hand Manage script                                              |     1                              |
+|     Making the Hand Manager script                                             |     1                              |
 |     Designing the cabin and messing around with some lighting                  |     0.5                            |
 |     Making the Card Movement script                                            |     1                              |
 |     Making the Arc Render script                                               |     1.5                            |
 |     Code   commenting + bugfixing                                              |     1                              |
+|     Making poster                                                              |     0.5                            |
+|     Making the GameManager script                                              |     1                              |
+|     Making the visible grid                                                    |     1                              |
 |     Making readme                                                              |     0.5                            |
-|     **All**                                                                        |     **11**                           |
+|     **All**                                                                    |     **11.5**                       |
 
 ## References
 - [How to make a card game in Unity](https://www.youtube.com/playlist?list=PLK8cTgLAUsQHkfCF73d43jhn185fu5h5c)
