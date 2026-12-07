@@ -52,7 +52,7 @@ Game features:
 |     Defining what traits cards needed, and how to store them.                  |     1                              |
 |     Making the first prefab of a card, and designing their visuals.            |     1                              |
 |     Making the Card Display script                                             |     0.5                            |
-|     Making the Hand Manage script                                              |     1                              |
+|     Making the Hand Manager script                                             |     1                              |
 |     Designing the cabin and messing around with some lighting                  |     0.5                            |
 |     Making the Card Movement script                                            |     1                              |
 |     Making the Arc Render script                                               |     1.5                            |
