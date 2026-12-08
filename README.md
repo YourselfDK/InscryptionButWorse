@@ -67,7 +67,7 @@ Game features:
 |     Making the GameManager script                                              |     1                              |
 |     Making the visible grid                                                    |     1                              |
 |     Making readme                                                              |     0.5                            |
-|     **All**                                                                    |     **11.5**                       |
+|     **All**                                                                    |     **13.5**                       |
 
 ## References
 - [How to make a card game in Unity](https://www.youtube.com/playlist?list=PLK8cTgLAUsQHkfCF73d43jhn185fu5h5c)
